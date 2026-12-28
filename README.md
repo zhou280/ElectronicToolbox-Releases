@@ -16,7 +16,7 @@
 ## 校验下载
 
 ```powershell
-Get-FileHash .\ElectronicToolbox-2.4.5-win-x64.exe -Algorithm SHA256
+Get-FileHash .\ElectronicToolbox-2.4.6-win-x64.exe -Algorithm SHA256
 ```
 
 与 `.sha256` 文件内容比对，一致再运行。
